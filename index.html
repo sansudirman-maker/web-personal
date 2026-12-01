@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio | Professional Profile</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a> <a href="#experience">Experience</a
+          ><a href="#research">Research</a><a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="nav-button"
+          >Let's Talk <i class="fas fa-arrow-right"></i
+        ></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1>Hello, I'm<br /><span>San Sudirman, S.Kom., M.Kom.</span></h1>
+          <h2>Dosen | Researcher | AI Enthusiast</h2>
+          <p>
+            Saya adalah akademisi dan praktisi teknologi informasi yang memiliki
+            ketertarikan pada Artificial Intelligence, Machine Learning,
+            Computer Vision, dan pengembangan teknologi digital.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Google Scholar"
+              ><i class="fas fa-graduation-cap"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <img
+            src="assets/images/profile.jpg"
+            alt="Foto profil"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user"></i><span>Ganti dengan foto profil</span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <strong>Academic & Research</strong
+              ><small>Technology Enthusiast</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Profesional dalam bidang teknologi dan pendidikan.</h3>
+            <p>
+              Saya memiliki ketertarikan dalam pengembangan ilmu pengetahuan,
+              penelitian, pendidikan, dan inovasi teknologi. Fokus saya adalah
+              mengembangkan solusi berbasis teknologi untuk menjawab berbagai
+              tantangan di era digital.
+            </p>
+            <p>
+              Melalui kegiatan akademik dan penelitian, saya terus mengembangkan
+              kompetensi dalam bidang Artificial Intelligence, Data Science, dan
+              Computer Vision.
+            </p>
+            <a href="#" class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div><small>Nama Lengkap</small><strong>Nama Anda</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <small>Profesi</small><strong>Dosen / Akademisi</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <small>Pendidikan</small><strong>Doctoral Student (S3)</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><small>Lokasi</small><strong>Indonesia</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div><small>Email</small><strong>email@example.com</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <small>Website</small><strong>www.yourwebsite.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Professional <strong>Skills</strong></h2>
+          <p>Kompetensi dan bidang keahlian yang saya kembangkan.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>Artificial Intelligence</h3>
+            <p>Pengembangan sistem cerdas dan model pembelajaran mesin.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-eye"></i>
+            <h3>Computer Vision</h3>
+            <p>
+              Image Processing, Image Classification, dan Image Segmentation.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Data Science</h3>
+            <p>Data Analysis, Data Mining, dan Predictive Modeling.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+              Pengembangan aplikasi web menggunakan PHP, HTML, CSS, dan
+              JavaScript.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-book-open"></i>
+            <h3>Academic Research</h3>
+            <p>
+              Penelitian ilmiah, publikasi, dan pengembangan karya akademik.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>Teaching</h3>
+            <p>Pendidikan, pengajaran, dan pengembangan materi pembelajaran.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Perjalanan pendidikan dan pengalaman profesional.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2024 - Present</span>
+            <h3>Doctoral Student (S3)</h3>
+            <h4>Universitas Brawijaya</h4>
+            <p>
+              Studi doktoral bidang Ilmu Komputer dengan fokus penelitian
+              Artificial Intelligence dan Computer Vision.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Present</span>
+            <h3>Dosen Tetap</h3>
+            <h4>Perguruan Tinggi</h4>
+            <p>
+              Melaksanakan kegiatan pendidikan, penelitian, dan pengabdian
+              kepada masyarakat.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Previous Education</span>
+            <h3>Master of Computer Science</h3>
+            <h4>Universitas / Institusi</h4>
+            <p>
+              Pendidikan magister dalam bidang ilmu komputer dan teknologi
+              informasi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY WORK</span>
+          <h2>Research & <strong>Projects</strong></h2>
+          <p>
+            Beberapa bidang penelitian dan pengembangan yang menjadi fokus saya.
+          </p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-robot"></i></div>
+            <span>ARTIFICIAL INTELLIGENCE</span>
+            <h3>Deep Learning for Computer Vision</h3>
+            <p>
+              Pengembangan model deep learning untuk klasifikasi dan analisis
+              citra digital.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-image"></i></div>
+            <span>IMAGE SEGMENTATION</span>
+            <h3>MultiResUNet Optimization</h3>
+            <p>
+              Optimasi hyperparameter arsitektur MultiResUNet menggunakan
+              algoritma metaheuristics.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-database"></i></div>
+            <span>DATA SCIENCE</span>
+            <h3>Machine Learning Research</h3>
+            <p>
+              Implementasi machine learning untuk analisis data dan pengembangan
+              model prediktif.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Work Together</h2>
+          <p>
+            Terbuka untuk kolaborasi penelitian, publikasi ilmiah, pengembangan
+            teknologi, dan kerja sama akademik.
+          </p>
+          <a href="mailto:email@example.com" class="btn-primary"
+            >Contact Me <i class="fas fa-paper-plane"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
+        <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-linkedin-in"></i></a
+          ><a href="#"><i class="fab fa-github"></i></a
+          ><a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
